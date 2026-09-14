@@ -29,3 +29,33 @@ ul{list-style:none;padding:0}li{position:relative;margin-bottom:11px;padding-lef
 @media(max-width:900px){.hamburger{display:flex}.nav-menu{position:absolute;top:70px;left:22px;right:22px;display:none;padding:12px;flex-direction:column;align-items:stretch;background:rgba(8,12,22,.97);border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 80px rgba(0,0,0,.5)}.nav-menu.active{display:flex}.nav-link{padding:12px 14px}.container,.certification-content{grid-template-columns:1fr}.card h4{min-height:0}}
 @media(max-width:600px){.navbar{top:10px;padding:0 12px}.content{width:min(100% - 24px,1120px)}.hero{min-height:70vh;padding:120px 8px 70px}.hero::before{font-size:12px}.hero::after{font-size:11px}h1{font-size:clamp(48px,17vw,70px)}h2{font-size:16px;line-height:1.55}.section-card,.skills-section{border-radius:16px}.section-card p,li{font-size:15px}.social-link{width:43px;height:43px}.card,.veille-card-main,.certification-card,.certification-placeholder{padding:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Professional visual direction */
+:root{--bg:#0b1020;--surface:rgba(18,26,45,.9);--line:rgba(148,163,184,.18);--text:#f8fafc;--muted:#a7b1c2;--cyan:#38bdf8;--blue:#60a5fa;--violet:#818cf8}
+body::before{background-image:linear-gradient(rgba(148,163,184,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.018) 1px,transparent 1px);background-size:64px 64px;mask-image:none}
+.background-circles{background:radial-gradient(circle at 15% 0%,rgba(56,189,248,.1),transparent 34%),radial-gradient(circle at 90% 35%,rgba(99,102,241,.08),transparent 32%),#0b1020}
+.background-circles::before,.background-circles::after{display:none}
+.content{width:min(1080px,calc(100% - 44px))}
+.logo-square{color:#fff;background:#2563eb;border-radius:10px;font-family:var(--sans);font-size:14px;box-shadow:none}
+.nav-container{background:rgba(11,16,32,.86);border-radius:14px}
+.nav-link{font-family:var(--sans);font-weight:600}.nav-link.active{color:#fff;background:#2563eb}
+.hero{min-height:68vh;padding:140px 20px 82px}
+.hero::before{content:"PORTFOLIO · BTS SIO SISR";margin-bottom:20px;color:var(--blue);font:700 12px var(--sans);letter-spacing:.14em}
+.hero::after{content:none}
+h1{font-size:clamp(52px,8vw,88px);font-weight:750;line-height:1;letter-spacing:-.055em;background:none;color:#f8fafc}
+h2{color:var(--muted);font:450 clamp(18px,3vw,25px) var(--sans);letter-spacing:-.02em}h2::before{content:none}
+.social-link{border-radius:10px}.social-link:hover{color:#fff;border-color:rgba(96,165,250,.55);background:rgba(37,99,235,.2);box-shadow:none}
+.section-card,.skills-section{padding:clamp(26px,4.5vw,50px);background:rgba(18,26,45,.78);border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.2)}
+.section-card::before,.skills-section::before{width:72px;background:#3b82f6}
+.section-card>h3::after,.skills-section>h3::after{content:none}
+.section-subtitle{margin-top:34px;color:#dbeafe}
+.highlight-box,.veille-intro{background:rgba(37,99,235,.08);border-color:rgba(96,165,250,.2);border-left-color:#3b82f6}
+.card,.veille-card-main,.certification-card,.certification-placeholder{background:rgba(9,14,28,.38);border-radius:12px}
+.card:hover{border-color:rgba(96,165,250,.32);background:rgba(15,23,42,.72)}
+.card h4{font-family:var(--sans);font-weight:650}
+.cv-button,.veille-button,.popup-close{color:#fff;background:#2563eb;border-color:#2563eb;font-family:var(--sans)}
+.cv-button:hover,.veille-button:hover,.popup-close:hover{background:#1d4ed8;box-shadow:none}
+.certif-button{color:#93c5fd;border-color:#3b82f6;font-family:var(--sans)}.certif-button:hover{color:#fff;background:#2563eb}
+.veille-badge{color:#bfdbfe;background:rgba(37,99,235,.12);border-color:rgba(96,165,250,.22);font-family:var(--sans)}
+.source-tag{font-family:var(--sans)}
+footer{font-family:var(--sans)}
